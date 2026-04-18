@@ -10,7 +10,7 @@ mixer.init()
 mixer.music.load("cosmosm.mp3")
 mixer.music.play()
 clock = time.Clock()
-FPS = 50
+FPS = 40
 
 class GameSprite(sprite.Sprite):
     def __init__(self, player_image, x, y, speed, w=65, h=65):
